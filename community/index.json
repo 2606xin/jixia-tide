@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:51:20.577624+00:00",
+  "generated_at": "2026-12-11T15:48:19.649545+00:00",
   "schema_version": 1,
   "score_formula": "10 + freshness(max 30) + commits(max 20) + mentions(max 30) + votes(max 25)",
   "records": [
@@ -16,7 +16,7 @@
       ],
       "created_at": "2026-09-30",
       "last_activity_at": "2026-09-30T11:36:33+00:00",
-      "age_days": 71,
+      "age_days": 72,
       "commit_count": 1,
       "mention_count": 1,
       "vote_support": 0,
