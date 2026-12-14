@@ -1,6 +1,6 @@
 # Skill Impact Signals
 
-Generated at: `2026-12-13T13:53:28.416977+00:00`
+Generated at: `2026-12-14T14:54:53.817472+00:00`
 
 This is not a store ranking or a final judgment of value. It is a public experiment panel built from auditable repository and GitHub signals.
 
