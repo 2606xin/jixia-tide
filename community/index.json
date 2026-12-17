@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:55:54.276473+00:00",
+  "generated_at": "2026-12-17T06:38:07.190764+00:00",
   "schema_version": 1,
   "score_formula": "10 + freshness(max 30) + commits(max 20) + mentions(max 30) + votes(max 25)",
   "records": [
